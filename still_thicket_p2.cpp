@@ -24,3 +24,15 @@ void find_missing_number_sum() {
     long long missing = expected - actual;
     (void)missing;
 }
+
+void compress_every_other_bit() {
+    unsigned int spread = 0b100010001010u;
+    unsigned int compact = 0u;
+    unsigned int out = 0u;
+    for (unsigned int bit = 0; bit < 12u; bit += 2u) {
+        compact |= ((spread >> bit) & 1u) << out;
+        ++out;
+    }
+    unsigned int result = compact;
+    (void)result;
+}

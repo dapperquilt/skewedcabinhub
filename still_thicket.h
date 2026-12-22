@@ -8,5 +8,7 @@ void split_balanced_strings_count();
 void deposit_bits_into_mask();
 void find_longest_increasing_run();
 void find_missing_number_sum();
+void find_maximal_square_area();
+void compress_every_other_bit();
 
 #endif

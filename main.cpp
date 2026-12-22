@@ -10,6 +10,8 @@ int main() {
     deposit_bits_into_mask();
     find_longest_increasing_run();
     find_missing_number_sum();
+    find_maximal_square_area();
+    compress_every_other_bit();
     misty_haven();
     vivid_thorn();
     lucid_meadow();
