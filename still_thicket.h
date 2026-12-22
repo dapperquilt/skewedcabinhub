@@ -1,0 +1,12 @@
+#ifndef STILL_THICKET_H
+#define STILL_THICKET_H
+
+#include <string>
+#include <vector>
+
+void split_balanced_strings_count();
+void deposit_bits_into_mask();
+void find_longest_increasing_run();
+void find_missing_number_sum();
+
+#endif

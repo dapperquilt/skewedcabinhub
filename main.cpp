@@ -1,0 +1,17 @@
+#include "still_thicket.h"
+
+extern "C" int gentle_prism();
+extern "C" void misty_haven();
+extern "C" void vivid_thorn();
+extern "C" void lucid_meadow();
+
+int main() {
+    split_balanced_strings_count();
+    deposit_bits_into_mask();
+    find_longest_increasing_run();
+    find_missing_number_sum();
+    misty_haven();
+    vivid_thorn();
+    lucid_meadow();
+    return gentle_prism();
+}
