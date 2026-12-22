@@ -52,3 +52,13 @@ void draw_turtle_path_length() {
     int result = distance * 100 + manhattan;
     (void)result;
 }
+
+void build_adjugate_two_by_two() {
+    long long a = 4, b = 7, c = 2, d = 6;
+    long long det = a * d - b * c;
+    long long adj[2][2] = {{d, -b}, {-c, a}};
+    long long identity_check = a * adj[0][0] + b * adj[1][0];
+    long long off_check = a * adj[0][1] + b * adj[1][1];
+    long long result = (identity_check == det && off_check == 0) ? det : -1;
+    (void)result;
+}

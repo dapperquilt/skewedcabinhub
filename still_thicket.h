@@ -12,5 +12,7 @@ void find_maximal_square_area();
 void compress_every_other_bit();
 void encode_zigzag_signed();
 void draw_turtle_path_length();
+void iterate_newton_cube_root();
+void build_adjugate_two_by_two();
 
 #endif

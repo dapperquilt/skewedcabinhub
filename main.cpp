@@ -14,6 +14,8 @@ int main() {
     compress_every_other_bit();
     encode_zigzag_signed();
     draw_turtle_path_length();
+    iterate_newton_cube_root();
+    build_adjugate_two_by_two();
     misty_haven();
     vivid_thorn();
     lucid_meadow();
