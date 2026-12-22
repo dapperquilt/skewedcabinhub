@@ -12,6 +12,8 @@ int main() {
     find_missing_number_sum();
     find_maximal_square_area();
     compress_every_other_bit();
+    encode_zigzag_signed();
+    draw_turtle_path_length();
     misty_haven();
     vivid_thorn();
     lucid_meadow();

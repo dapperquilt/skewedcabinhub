@@ -10,5 +10,7 @@ void find_longest_increasing_run();
 void find_missing_number_sum();
 void find_maximal_square_area();
 void compress_every_other_bit();
+void encode_zigzag_signed();
+void draw_turtle_path_length();
 
 #endif

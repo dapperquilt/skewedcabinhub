@@ -36,3 +36,19 @@ void compress_every_other_bit() {
     unsigned int result = compact;
     (void)result;
 }
+
+void draw_turtle_path_length() {
+    std::string commands = "FFRFFLFFRFRFFLFFF";
+    int x = 0, y = 0, heading = 0;
+    const int dx[4] = {1, 0, -1, 0};
+    const int dy[4] = {0, 1, 0, -1};
+    int distance = 0;
+    for (char cmd : commands) {
+        if (cmd == 'R') heading = (heading + 1) % 4;
+        else if (cmd == 'L') heading = (heading + 3) % 4;
+        else if (cmd == 'F') { x += dx[heading]; y += dy[heading]; distance++; }
+    }
+    int manhattan = (x < 0 ? -x : x) + (y < 0 ? -y : y);
+    int result = distance * 100 + manhattan;
+    (void)result;
+}
