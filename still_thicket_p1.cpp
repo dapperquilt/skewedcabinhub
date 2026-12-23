@@ -72,16 +72,3 @@ void simulate_stop_and_wait_arq() {
     int result = sent_ok * 100 + retransmissions;
     (void)result;
 }
-
-void generate_even_perfect_from_mersenne() {
-    int exponents[4] = {2, 3, 5, 7};
-    std::vector<long long> perfects;
-    for (int p : exponents) {
-        long long mersenne = (1LL << p) - 1;
-        bool prime = mersenne > 1;
-        for (long long d = 2; d * d <= mersenne; ++d) prime = prime && (mersenne % d != 0);
-        if (prime) perfects.push_back((1LL << (p - 1)) * mersenne);
-    }
-    std::size_t generated = perfects.size();
-    (void)generated;
-}
