@@ -13,5 +13,7 @@ void compress_every_other_bit();
 void encode_zigzag_signed();
 void draw_turtle_path_length();
 void build_adjugate_two_by_two();
+void iterate_newton_cube_root();
+void simulate_stop_and_wait_arq();
 
 #endif

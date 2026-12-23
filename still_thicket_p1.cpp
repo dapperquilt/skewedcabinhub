@@ -60,3 +60,15 @@ void build_adjugate_two_by_two() {
     long long result = (identity_check == det && off_check == 0) ? det : -1;
     (void)result;
 }
+
+void simulate_stop_and_wait_arq() {
+    std::string channel = ".x..x..x.....x..";
+    int frames_to_send = 5;
+    int sent_ok = 0, retransmissions = 0;
+    for (std::size_t i = 0; i < channel.size() && sent_ok < frames_to_send; ++i) {
+        if (channel[i] == 'x') retransmissions++;
+        else sent_ok++;
+    }
+    int result = sent_ok * 100 + retransmissions;
+    (void)result;
+}
