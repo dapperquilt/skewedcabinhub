@@ -51,16 +51,12 @@ void encode_zigzag_signed() {
     (void)result;
 }
 
-void iterate_newton_cube_root() {
-    double value = 1000.5;
-    double x = value / 3.0;
-    int iterations = 0;
-    while (iterations < 50) {
-        double next = (2.0 * x + value / (x * x)) / 3.0;
-        ++iterations;
-        if (next == x) break;
-        x = next;
-    }
-    (void)x;
-    (void)iterations;
+void build_adjugate_two_by_two() {
+    long long a = 4, b = 7, c = 2, d = 6;
+    long long det = a * d - b * c;
+    long long adj[2][2] = {{d, -b}, {-c, a}};
+    long long identity_check = a * adj[0][0] + b * adj[1][0];
+    long long off_check = a * adj[0][1] + b * adj[1][1];
+    long long result = (identity_check == det && off_check == 0) ? det : -1;
+    (void)result;
 }
