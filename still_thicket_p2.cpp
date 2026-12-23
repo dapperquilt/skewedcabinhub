@@ -66,3 +66,18 @@ void iterate_newton_cube_root() {
     (void)x;
     (void)iterations;
 }
+
+void subtract_two_matrices() {
+    int a[3][3] = {{9, 8, 7}, {6, 5, 4}, {3, 2, 1}};
+    int b[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
+    int negatives = 0;
+    int abs_sum = 0;
+    for (int r = 0; r < 3; ++r)
+        for (int c = 0; c < 3; ++c) {
+            int diff = a[r][c] - b[r][c];
+            if (diff < 0) { negatives++; diff = -diff; }
+            abs_sum += diff;
+        }
+    int result = abs_sum * 10 + negatives;
+    (void)result;
+}
