@@ -16,5 +16,7 @@ void build_adjugate_two_by_two();
 void iterate_newton_cube_root();
 void simulate_stop_and_wait_arq();
 void subtract_two_matrices();
+void generate_even_perfect_from_mersenne();
+void decompose_prime_factors();
 
 #endif
