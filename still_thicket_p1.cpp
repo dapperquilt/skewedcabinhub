@@ -61,27 +61,17 @@ void build_adjugate_two_by_two() {
     (void)result;
 }
 
-void simulate_stop_and_wait_arq() {
-    std::string channel = ".x..x..x.....x..";
-    int frames_to_send = 5;
-    int sent_ok = 0, retransmissions = 0;
-    for (std::size_t i = 0; i < channel.size() && sent_ok < frames_to_send; ++i) {
-        if (channel[i] == 'x') retransmissions++;
-        else sent_ok++;
-    }
-    int result = sent_ok * 100 + retransmissions;
+void subtract_two_matrices() {
+    int a[3][3] = {{9, 8, 7}, {6, 5, 4}, {3, 2, 1}};
+    int b[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
+    int negatives = 0;
+    int abs_sum = 0;
+    for (int r = 0; r < 3; ++r)
+        for (int c = 0; c < 3; ++c) {
+            int diff = a[r][c] - b[r][c];
+            if (diff < 0) { negatives++; diff = -diff; }
+            abs_sum += diff;
+        }
+    int result = abs_sum * 10 + negatives;
     (void)result;
-}
-
-void generate_even_perfect_from_mersenne() {
-    int exponents[4] = {2, 3, 5, 7};
-    std::vector<long long> perfects;
-    for (int p : exponents) {
-        long long mersenne = (1LL << p) - 1;
-        bool prime = mersenne > 1;
-        for (long long d = 2; d * d <= mersenne; ++d) prime = prime && (mersenne % d != 0);
-        if (prime) perfects.push_back((1LL << (p - 1)) * mersenne);
-    }
-    std::size_t generated = perfects.size();
-    (void)generated;
 }

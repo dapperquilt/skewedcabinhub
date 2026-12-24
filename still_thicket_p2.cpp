@@ -53,32 +53,15 @@ void draw_turtle_path_length() {
     (void)result;
 }
 
-void iterate_newton_cube_root() {
-    double value = 1000.5;
-    double x = value / 3.0;
-    int iterations = 0;
-    while (iterations < 50) {
-        double next = (2.0 * x + value / (x * x)) / 3.0;
-        ++iterations;
-        if (next == x) break;
-        x = next;
+void simulate_stop_and_wait_arq() {
+    std::string channel = ".x..x..x.....x..";
+    int frames_to_send = 5;
+    int sent_ok = 0, retransmissions = 0;
+    for (std::size_t i = 0; i < channel.size() && sent_ok < frames_to_send; ++i) {
+        if (channel[i] == 'x') retransmissions++;
+        else sent_ok++;
     }
-    (void)x;
-    (void)iterations;
-}
-
-void subtract_two_matrices() {
-    int a[3][3] = {{9, 8, 7}, {6, 5, 4}, {3, 2, 1}};
-    int b[3][3] = {{1, 2, 3}, {4, 5, 6}, {7, 8, 9}};
-    int negatives = 0;
-    int abs_sum = 0;
-    for (int r = 0; r < 3; ++r)
-        for (int c = 0; c < 3; ++c) {
-            int diff = a[r][c] - b[r][c];
-            if (diff < 0) { negatives++; diff = -diff; }
-            abs_sum += diff;
-        }
-    int result = abs_sum * 10 + negatives;
+    int result = sent_ok * 100 + retransmissions;
     (void)result;
 }
 
