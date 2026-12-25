@@ -17,5 +17,7 @@ void simulate_stop_and_wait_arq();
 void subtract_two_matrices();
 void decompose_prime_factors();
 void iterate_newton_cube_root();
+void generate_even_perfect_from_mersenne();
+void implement_stack_with_queue();
 
 #endif

@@ -19,6 +19,8 @@ int main() {
     subtract_two_matrices();
     decompose_prime_factors();
     iterate_newton_cube_root();
+    generate_even_perfect_from_mersenne();
+    implement_stack_with_queue();
     misty_haven();
     vivid_thorn();
     lucid_meadow();
