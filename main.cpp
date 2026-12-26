@@ -21,6 +21,8 @@ int main() {
     iterate_newton_cube_root();
     generate_even_perfect_from_mersenne();
     implement_stack_with_queue();
+    detect_emirp_number();
+    detect_binary_palindrome();
     misty_haven();
     vivid_thorn();
     lucid_meadow();

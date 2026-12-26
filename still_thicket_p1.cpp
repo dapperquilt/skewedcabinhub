@@ -109,3 +109,14 @@ void implement_stack_with_queue() {
     for (std::size_t i = 0; i < popped.size(); ++i) result += popped[i] * static_cast<int>(i + 1);
     (void)result;
 }
+
+void detect_binary_palindrome() {
+    unsigned int value = 0b101101101u;
+    unsigned int reversed = 0, width = 0;
+    for (unsigned int t = value; t > 0; t >>= 1) {
+        reversed = (reversed << 1) | (t & 1u);
+        ++width;
+    }
+    bool same = reversed == value && width <= 32;
+    (void)same;
+}

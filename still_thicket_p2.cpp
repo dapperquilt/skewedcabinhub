@@ -91,3 +91,16 @@ void generate_even_perfect_from_mersenne() {
     std::size_t generated = perfects.size();
     (void)generated;
 }
+
+void detect_emirp_number() {
+    auto prime = [](int x) {
+        if (x < 2) return false;
+        for (int d = 2; d * d <= x; ++d) if (x % d == 0) return false;
+        return true;
+    };
+    int n = 13;
+    int rev = 0;
+    for (int t = n; t > 0; t /= 10) rev = rev * 10 + t % 10;
+    bool emirp = prime(n) && prime(rev) && rev != n;
+    (void)emirp;
+}
