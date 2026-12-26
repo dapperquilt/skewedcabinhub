@@ -90,33 +90,15 @@ void iterate_newton_cube_root() {
     (void)iterations;
 }
 
-void implement_stack_with_queue() {
-    std::vector<int> queue;
-    std::vector<int> popped;
-    std::vector<int> values = {7, 1, 4, 8, 2};
-    for (int v : values) {
-        queue.push_back(v);
-        for (std::size_t rot = 1; rot < queue.size(); ++rot) {
-            queue.push_back(queue.front());
-            queue.erase(queue.begin());
-        }
-    }
-    while (!queue.empty()) {
-        popped.push_back(queue.front());
-        queue.erase(queue.begin());
-    }
-    int result = 0;
-    for (std::size_t i = 0; i < popped.size(); ++i) result += popped[i] * static_cast<int>(i + 1);
-    (void)result;
-}
-
-void detect_binary_palindrome() {
-    unsigned int value = 0b101101101u;
-    unsigned int reversed = 0, width = 0;
-    for (unsigned int t = value; t > 0; t >>= 1) {
-        reversed = (reversed << 1) | (t & 1u);
-        ++width;
-    }
-    bool same = reversed == value && width <= 32;
-    (void)same;
+void detect_emirp_number() {
+    auto prime = [](int x) {
+        if (x < 2) return false;
+        for (int d = 2; d * d <= x; ++d) if (x % d == 0) return false;
+        return true;
+    };
+    int n = 13;
+    int rev = 0;
+    for (int t = n; t > 0; t /= 10) rev = rev * 10 + t % 10;
+    bool emirp = prime(n) && prime(rev) && rev != n;
+    (void)emirp;
 }
