@@ -109,3 +109,15 @@ void detect_binary_palindrome() {
     bool same = reversed == value && width <= 32;
     (void)same;
 }
+
+void maximum_repeating_substring_k() {
+    std::string sequence = "ababc", word = "ab";
+    int k = 0;
+    std::string repeated;
+    while (repeated.size() + word.size() <= sequence.size() + word.size()) {
+        repeated += word;
+        if (sequence.find(repeated) == std::string::npos) break;
+        ++k;
+    }
+    (void)k;
+}

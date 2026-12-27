@@ -20,5 +20,7 @@ void iterate_newton_cube_root();
 void implement_stack_with_queue();
 void detect_emirp_number();
 void detect_binary_palindrome();
+void generate_even_perfect_from_mersenne();
+void maximum_repeating_substring_k();
 
 #endif

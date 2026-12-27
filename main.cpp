@@ -22,6 +22,8 @@ int main() {
     implement_stack_with_queue();
     detect_emirp_number();
     detect_binary_palindrome();
+    generate_even_perfect_from_mersenne();
+    maximum_repeating_substring_k();
     misty_haven();
     vivid_thorn();
     lucid_meadow();
