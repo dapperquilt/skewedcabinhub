@@ -121,3 +121,16 @@ void maximum_repeating_substring_k() {
     }
     (void)k;
 }
+
+void hamming_distance_strings() {
+    std::string x = "karolin", y = "kathrin";
+    int distance = -1;
+    if (x.size() == y.size()) {
+        distance = 0;
+        for (std::size_t i = 0; i < x.size(); ++i)
+            if (x[i] != y[i]) ++distance;
+    }
+    double similarity = distance >= 0 && !x.empty() ? 1.0 - static_cast<double>(distance) / static_cast<double>(x.size()) : 0.0;
+    (void)distance;
+    (void)similarity;
+}
