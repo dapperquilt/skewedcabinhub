@@ -116,16 +116,15 @@ void generate_even_perfect_from_mersenne() {
     (void)generated;
 }
 
-void classify_vector_octant() {
-    int vx = -3, vy = 7;
-    int ax = vx < 0 ? -vx : vx;
-    int ay = vy < 0 ? -vy : vy;
-    bool steep = ay > ax;
-    int octant;
-    if (vx >= 0 && vy >= 0) octant = steep ? 1 : 0;
-    else if (vx < 0 && vy >= 0) octant = steep ? 2 : 3;
-    else if (vx < 0 && vy < 0) octant = steep ? 5 : 4;
-    else octant = steep ? 6 : 7;
-    int result = octant;
-    (void)result;
+void hamming_distance_strings() {
+    std::string x = "karolin", y = "kathrin";
+    int distance = -1;
+    if (x.size() == y.size()) {
+        distance = 0;
+        for (std::size_t i = 0; i < x.size(); ++i)
+            if (x[i] != y[i]) ++distance;
+    }
+    double similarity = distance >= 0 && !x.empty() ? 1.0 - static_cast<double>(distance) / static_cast<double>(x.size()) : 0.0;
+    (void)distance;
+    (void)similarity;
 }

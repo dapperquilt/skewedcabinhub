@@ -24,7 +24,6 @@ int main() {
     detect_binary_palindrome();
     generate_even_perfect_from_mersenne();
     maximum_repeating_substring_k();
-    classify_vector_octant();
     hamming_distance_strings();
     misty_haven();
     vivid_thorn();
