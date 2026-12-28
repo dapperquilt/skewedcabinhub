@@ -19,10 +19,8 @@ int main() {
     subtract_two_matrices();
     decompose_prime_factors();
     iterate_newton_cube_root();
-    implement_stack_with_queue();
     detect_emirp_number();
     detect_binary_palindrome();
-    generate_even_perfect_from_mersenne();
     maximum_repeating_substring_k();
     hamming_distance_strings();
     misty_haven();

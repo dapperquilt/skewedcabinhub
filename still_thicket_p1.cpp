@@ -90,30 +90,15 @@ void iterate_newton_cube_root() {
     (void)iterations;
 }
 
-void detect_emirp_number() {
-    auto prime = [](int x) {
-        if (x < 2) return false;
-        for (int d = 2; d * d <= x; ++d) if (x % d == 0) return false;
-        return true;
-    };
-    int n = 13;
-    int rev = 0;
-    for (int t = n; t > 0; t /= 10) rev = rev * 10 + t % 10;
-    bool emirp = prime(n) && prime(rev) && rev != n;
-    (void)emirp;
-}
-
-void generate_even_perfect_from_mersenne() {
-    int exponents[4] = {2, 3, 5, 7};
-    std::vector<long long> perfects;
-    for (int p : exponents) {
-        long long mersenne = (1LL << p) - 1;
-        bool prime = mersenne > 1;
-        for (long long d = 2; d * d <= mersenne; ++d) prime = prime && (mersenne % d != 0);
-        if (prime) perfects.push_back((1LL << (p - 1)) * mersenne);
+void detect_binary_palindrome() {
+    unsigned int value = 0b101101101u;
+    unsigned int reversed = 0, width = 0;
+    for (unsigned int t = value; t > 0; t >>= 1) {
+        reversed = (reversed << 1) | (t & 1u);
+        ++width;
     }
-    std::size_t generated = perfects.size();
-    (void)generated;
+    bool same = reversed == value && width <= 32;
+    (void)same;
 }
 
 void hamming_distance_strings() {

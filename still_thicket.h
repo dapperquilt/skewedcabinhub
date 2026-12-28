@@ -17,10 +17,8 @@ void simulate_stop_and_wait_arq();
 void subtract_two_matrices();
 void decompose_prime_factors();
 void iterate_newton_cube_root();
-void implement_stack_with_queue();
 void detect_emirp_number();
 void detect_binary_palindrome();
-void generate_even_perfect_from_mersenne();
 void maximum_repeating_substring_k();
 void hamming_distance_strings();
 
