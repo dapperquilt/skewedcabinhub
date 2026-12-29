@@ -4,7 +4,6 @@
 #include <string>
 #include <vector>
 
-void split_balanced_strings_count();
 void deposit_bits_into_mask();
 void find_longest_increasing_run();
 void find_missing_number_sum();
@@ -16,7 +15,6 @@ void build_adjugate_two_by_two();
 void simulate_stop_and_wait_arq();
 void subtract_two_matrices();
 void decompose_prime_factors();
-void iterate_newton_cube_root();
 void detect_emirp_number();
 void detect_binary_palindrome();
 void maximum_repeating_substring_k();

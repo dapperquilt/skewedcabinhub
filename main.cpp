@@ -6,7 +6,6 @@ extern "C" void vivid_thorn();
 extern "C" void lucid_meadow();
 
 int main() {
-    split_balanced_strings_count();
     deposit_bits_into_mask();
     find_longest_increasing_run();
     find_missing_number_sum();
@@ -18,7 +17,6 @@ int main() {
     simulate_stop_and_wait_arq();
     subtract_two_matrices();
     decompose_prime_factors();
-    iterate_newton_cube_root();
     detect_emirp_number();
     detect_binary_palindrome();
     maximum_repeating_substring_k();
