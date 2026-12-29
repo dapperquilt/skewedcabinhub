@@ -21,6 +21,8 @@ int main() {
     detect_binary_palindrome();
     maximum_repeating_substring_k();
     hamming_distance_strings();
+    split_balanced_strings_count();
+    iterate_newton_cube_root();
     misty_haven();
     vivid_thorn();
     lucid_meadow();

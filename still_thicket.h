@@ -19,5 +19,7 @@ void detect_emirp_number();
 void detect_binary_palindrome();
 void maximum_repeating_substring_k();
 void hamming_distance_strings();
+void split_balanced_strings_count();
+void iterate_newton_cube_root();
 
 #endif

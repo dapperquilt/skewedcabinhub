@@ -90,3 +90,13 @@ void maximum_repeating_substring_k() {
     }
     (void)k;
 }
+
+void split_balanced_strings_count() {
+    std::string s = "RLRRLLRLRL";
+    int balance = 0, pieces = 0;
+    for (char c : s) {
+        balance += (c == 'R') ? 1 : -1;
+        if (balance == 0) ++pieces;
+    }
+    (void)pieces;
+}
