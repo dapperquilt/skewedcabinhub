@@ -21,5 +21,7 @@ void maximum_repeating_substring_k();
 void hamming_distance_strings();
 void split_balanced_strings_count();
 void iterate_newton_cube_root();
+void generate_even_perfect_from_mersenne();
+void implement_stack_with_queue();
 
 #endif

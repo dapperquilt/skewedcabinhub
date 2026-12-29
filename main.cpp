@@ -23,6 +23,8 @@ int main() {
     hamming_distance_strings();
     split_balanced_strings_count();
     iterate_newton_cube_root();
+    generate_even_perfect_from_mersenne();
+    implement_stack_with_queue();
     misty_haven();
     vivid_thorn();
     lucid_meadow();

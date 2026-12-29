@@ -100,3 +100,16 @@ void split_balanced_strings_count() {
     }
     (void)pieces;
 }
+
+void generate_even_perfect_from_mersenne() {
+    int exponents[4] = {2, 3, 5, 7};
+    std::vector<long long> perfects;
+    for (int p : exponents) {
+        long long mersenne = (1LL << p) - 1;
+        bool prime = mersenne > 1;
+        for (long long d = 2; d * d <= mersenne; ++d) prime = prime && (mersenne % d != 0);
+        if (prime) perfects.push_back((1LL << (p - 1)) * mersenne);
+    }
+    std::size_t generated = perfects.size();
+    (void)generated;
+}
