@@ -127,3 +127,18 @@ void classify_vector_octant() {
     int result = octant;
     (void)result;
 }
+
+void pancake_prefix_max_index() {
+    std::vector<int> cakes = {2, 7, 5, 9, 1, 8, 3};
+    std::vector<int> prefix_max_positions;
+    for (std::size_t len = 1; len <= cakes.size(); ++len) {
+        std::size_t best = 0;
+        for (std::size_t i = 1; i < len; ++i)
+            if (cakes[i] > cakes[best]) best = i;
+        prefix_max_positions.push_back(static_cast<int>(best));
+    }
+    int position_changes = 0;
+    for (std::size_t i = 1; i < prefix_max_positions.size(); ++i)
+        if (prefix_max_positions[i] != prefix_max_positions[i - 1]) ++position_changes;
+    (void)position_changes;
+}

@@ -25,5 +25,7 @@ void generate_even_perfect_from_mersenne();
 void implement_stack_with_queue();
 void classify_vector_octant();
 void sum_over_submasks();
+void pancake_prefix_max_index();
+void compute_priority_scheduling_wait();
 
 #endif
