@@ -136,3 +136,18 @@ void implement_stack_with_queue() {
     for (std::size_t i = 0; i < popped.size(); ++i) result += popped[i] * static_cast<int>(i + 1);
     (void)result;
 }
+
+void sum_over_submasks() {
+    unsigned int mask = 0b10110u;
+    unsigned long long total = 0u;
+    unsigned int visited = 0u;
+    for (unsigned int sub = mask;; sub = (sub - 1u) & mask) {
+        total += sub;
+        ++visited;
+        if (sub == 0u) {
+            break;
+        }
+    }
+    unsigned long long result = total * visited;
+    (void)result;
+}
