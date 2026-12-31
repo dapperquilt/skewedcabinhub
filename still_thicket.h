@@ -26,5 +26,7 @@ void implement_stack_with_queue();
 void sum_over_submasks();
 void pancake_prefix_max_index();
 void compute_priority_scheduling_wait();
+void classify_vector_octant();
+void hash_sdbm_string();
 
 #endif

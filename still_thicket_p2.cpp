@@ -147,3 +147,14 @@ void compute_priority_scheduling_wait() {
     int result = wait_total;
     (void)result;
 }
+
+void hash_sdbm_string() {
+    std::string text = "sdbm hash";
+    unsigned int hash = 0u;
+    for (char ch : text) {
+        unsigned int c = static_cast<unsigned char>(ch);
+        hash = c + (hash << 6) + (hash << 16) - hash;
+    }
+    unsigned int result = hash;
+    (void)result;
+}

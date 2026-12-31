@@ -28,6 +28,8 @@ int main() {
     sum_over_submasks();
     pancake_prefix_max_index();
     compute_priority_scheduling_wait();
+    classify_vector_octant();
+    hash_sdbm_string();
     misty_haven();
     vivid_thorn();
     lucid_meadow();
