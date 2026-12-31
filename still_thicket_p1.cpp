@@ -162,3 +162,17 @@ void hash_sdbm_string() {
     unsigned int result = hash;
     (void)result;
 }
+
+void compute_euler_totient() {
+    int n = 360;
+    int remaining = n;
+    int phi = n;
+    for (int p = 2; p * p <= remaining; ++p) {
+        if (remaining % p == 0) {
+            while (remaining % p == 0) remaining /= p;
+            phi -= phi / p;
+        }
+    }
+    if (remaining > 1) phi -= phi / remaining;
+    (void)phi;
+}
