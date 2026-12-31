@@ -152,16 +152,13 @@ void pancake_prefix_max_index() {
     (void)position_changes;
 }
 
-void classify_vector_octant() {
-    int vx = -3, vy = 7;
-    int ax = vx < 0 ? -vx : vx;
-    int ay = vy < 0 ? -vy : vy;
-    bool steep = ay > ax;
-    int octant;
-    if (vx >= 0 && vy >= 0) octant = steep ? 1 : 0;
-    else if (vx < 0 && vy >= 0) octant = steep ? 2 : 3;
-    else if (vx < 0 && vy < 0) octant = steep ? 5 : 4;
-    else octant = steep ? 6 : 7;
-    int result = octant;
+void hash_sdbm_string() {
+    std::string text = "sdbm hash";
+    unsigned int hash = 0u;
+    for (char ch : text) {
+        unsigned int c = static_cast<unsigned char>(ch);
+        hash = c + (hash << 6) + (hash << 16) - hash;
+    }
+    unsigned int result = hash;
     (void)result;
 }
