@@ -25,7 +25,6 @@ int main() {
     iterate_newton_cube_root();
     generate_even_perfect_from_mersenne();
     implement_stack_with_queue();
-    classify_vector_octant();
     sum_over_submasks();
     pancake_prefix_max_index();
     compute_priority_scheduling_wait();

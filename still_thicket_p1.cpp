@@ -137,36 +137,17 @@ void implement_stack_with_queue() {
     (void)result;
 }
 
-void sum_over_submasks() {
-    unsigned int mask = 0b10110u;
-    unsigned long long total = 0u;
-    unsigned int visited = 0u;
-    for (unsigned int sub = mask;; sub = (sub - 1u) & mask) {
-        total += sub;
-        ++visited;
-        if (sub == 0u) {
-            break;
-        }
+void pancake_prefix_max_index() {
+    std::vector<int> cakes = {2, 7, 5, 9, 1, 8, 3};
+    std::vector<int> prefix_max_positions;
+    for (std::size_t len = 1; len <= cakes.size(); ++len) {
+        std::size_t best = 0;
+        for (std::size_t i = 1; i < len; ++i)
+            if (cakes[i] > cakes[best]) best = i;
+        prefix_max_positions.push_back(static_cast<int>(best));
     }
-    unsigned long long result = total * visited;
-    (void)result;
-}
-
-void compute_priority_scheduling_wait() {
-    std::vector<int> burst = {10, 1, 2, 1, 5};
-    std::vector<int> priority = {3, 1, 4, 5, 2};
-    std::vector<bool> finished(burst.size(), false);
-    int elapsed = 0;
-    int wait_total = 0;
-    for (std::size_t n = 0; n < burst.size(); ++n) {
-        int chosen = -1;
-        for (std::size_t i = 0; i < burst.size(); ++i) {
-            if (!finished[i] && (chosen < 0 || priority[i] < priority[chosen])) chosen = static_cast<int>(i);
-        }
-        wait_total += elapsed;
-        elapsed += burst[chosen];
-        finished[chosen] = true;
-    }
-    int result = wait_total;
-    (void)result;
+    int position_changes = 0;
+    for (std::size_t i = 1; i < prefix_max_positions.size(); ++i)
+        if (prefix_max_positions[i] != prefix_max_positions[i - 1]) ++position_changes;
+    (void)position_changes;
 }

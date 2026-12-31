@@ -114,31 +114,36 @@ void generate_even_perfect_from_mersenne() {
     (void)generated;
 }
 
-void classify_vector_octant() {
-    int vx = -3, vy = 7;
-    int ax = vx < 0 ? -vx : vx;
-    int ay = vy < 0 ? -vy : vy;
-    bool steep = ay > ax;
-    int octant;
-    if (vx >= 0 && vy >= 0) octant = steep ? 1 : 0;
-    else if (vx < 0 && vy >= 0) octant = steep ? 2 : 3;
-    else if (vx < 0 && vy < 0) octant = steep ? 5 : 4;
-    else octant = steep ? 6 : 7;
-    int result = octant;
+void sum_over_submasks() {
+    unsigned int mask = 0b10110u;
+    unsigned long long total = 0u;
+    unsigned int visited = 0u;
+    for (unsigned int sub = mask;; sub = (sub - 1u) & mask) {
+        total += sub;
+        ++visited;
+        if (sub == 0u) {
+            break;
+        }
+    }
+    unsigned long long result = total * visited;
     (void)result;
 }
 
-void pancake_prefix_max_index() {
-    std::vector<int> cakes = {2, 7, 5, 9, 1, 8, 3};
-    std::vector<int> prefix_max_positions;
-    for (std::size_t len = 1; len <= cakes.size(); ++len) {
-        std::size_t best = 0;
-        for (std::size_t i = 1; i < len; ++i)
-            if (cakes[i] > cakes[best]) best = i;
-        prefix_max_positions.push_back(static_cast<int>(best));
+void compute_priority_scheduling_wait() {
+    std::vector<int> burst = {10, 1, 2, 1, 5};
+    std::vector<int> priority = {3, 1, 4, 5, 2};
+    std::vector<bool> finished(burst.size(), false);
+    int elapsed = 0;
+    int wait_total = 0;
+    for (std::size_t n = 0; n < burst.size(); ++n) {
+        int chosen = -1;
+        for (std::size_t i = 0; i < burst.size(); ++i) {
+            if (!finished[i] && (chosen < 0 || priority[i] < priority[chosen])) chosen = static_cast<int>(i);
+        }
+        wait_total += elapsed;
+        elapsed += burst[chosen];
+        finished[chosen] = true;
     }
-    int position_changes = 0;
-    for (std::size_t i = 1; i < prefix_max_positions.size(); ++i)
-        if (prefix_max_positions[i] != prefix_max_positions[i - 1]) ++position_changes;
-    (void)position_changes;
+    int result = wait_total;
+    (void)result;
 }
