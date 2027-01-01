@@ -29,7 +29,6 @@ int main() {
     pancake_prefix_max_index();
     compute_priority_scheduling_wait();
     hash_sdbm_string();
-    classify_vector_octant();
     compute_euler_totient();
     misty_haven();
     vivid_thorn();

@@ -27,7 +27,6 @@ void sum_over_submasks();
 void pancake_prefix_max_index();
 void compute_priority_scheduling_wait();
 void hash_sdbm_string();
-void classify_vector_octant();
 void compute_euler_totient();
 
 #endif

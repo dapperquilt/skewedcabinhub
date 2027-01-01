@@ -148,16 +148,16 @@ void compute_priority_scheduling_wait() {
     (void)result;
 }
 
-void classify_vector_octant() {
-    int vx = -3, vy = 7;
-    int ax = vx < 0 ? -vx : vx;
-    int ay = vy < 0 ? -vy : vy;
-    bool steep = ay > ax;
-    int octant;
-    if (vx >= 0 && vy >= 0) octant = steep ? 1 : 0;
-    else if (vx < 0 && vy >= 0) octant = steep ? 2 : 3;
-    else if (vx < 0 && vy < 0) octant = steep ? 5 : 4;
-    else octant = steep ? 6 : 7;
-    int result = octant;
-    (void)result;
+void compute_euler_totient() {
+    int n = 360;
+    int remaining = n;
+    int phi = n;
+    for (int p = 2; p * p <= remaining; ++p) {
+        if (remaining % p == 0) {
+            while (remaining % p == 0) remaining /= p;
+            phi -= phi / p;
+        }
+    }
+    if (remaining > 1) phi -= phi / remaining;
+    (void)phi;
 }
